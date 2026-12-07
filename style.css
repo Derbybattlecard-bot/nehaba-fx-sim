@@ -1,0 +1,16 @@
+:root { --bg:#0d1424; --card:#182238; --line:#2a3858; --text:#f5f7fa; --sub:#a0aec4; --accent:#ffc43d; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:"Noto Sans JP","Yu Gothic UI","Hiragino Sans","Meiryo",sans-serif; line-height:1.8; }
+.hero { display:block; width:100%; max-width:1235px; margin:0 auto; }
+main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+.head { display:flex; align-items:center; gap:18px; }
+.head img { width:88px; height:88px; border-radius:50%; }
+h1 { margin:0; font-size:26px; line-height:1.35; }
+h2 { font-size:19px; margin:36px 0 10px; }
+.tag { color:var(--accent); font-weight:700; font-size:14px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+.card > :first-child { margin-top:0; } .card > :last-child { margin-bottom:0; }
+ul { padding-left:1.2em; }
+a { color:var(--accent); overflow-wrap:anywhere; }
+.note, footer { color:var(--sub); font-size:13px; }
+footer { text-align:center; margin-top:40px; }
